@@ -6,3 +6,5 @@ obj/
 *.suo
 *.pdb
 artifacts/
+
+build-release.ps1
